@@ -1,107 +1,38 @@
-<div align="center">
-
-<h1>Hi 👋, I'm Akash Lakhwan</h1>
-
-<h3>
-Software Engineer | Full-Stack Developer | Problem Solver
-</h3>
-
-<h4>
-Java • C++ • React • Node.js • MongoDB
-</h4>
-
-</div>
-
-<br>
-
-<ul>
-<li>🔭 I’m currently working on <b>Examora — Your future, mapped out one exam at a time.</b></li>
-
-<li>🌱 I’m currently learning <b>Advanced Backend Development, System Design, Cloud Computing, AI/ML, and Scalable Architectures</b></li>
-
-<li>🤝 I’m looking for help with 
-<a href="https://github.com/SUPREME-AKASH-DEVELOPER">
-Scalable backend systems, AI integrations, and system design
-</a>
-</li>
-
-<li>👯 I’m looking to collaborate on 
-<a href="https://github.com/SUPREME-AKASH-DEVELOPER">
-Open-source full-stack projects and innovative web applications
-</a>
-</li>
-
-<li>💬 Ask me about <b>C++, Java, JavaScript, React, Node.js, MongoDB, APIs, and DSA</b></li>
-
-<li>👨‍💻 Portfolio:
-<a href="https://akash-portfolio-ashy.vercel.app/">
-akash-portfolio-ashy.vercel.app
-</a>
-</li>
-
-<li>📝 Articles:
-<a href="https://dev.to/supremeakashdeveloper">
-dev.to/supremeakashdeveloper
-</a>
-</li>
-
-<li>📄 LinkedIn:
-<a href="https://www.linkedin.com/in/akash-lakhwan-5a729a250/">
-akash-lakhwan-5a729a250
-</a>
-</li>
-
-<li>📫 Reach me at <b>akashlakhwan2329@gmail.com</b></li>
-
-<li>⚡ Fun fact: <b>I enjoy learning by building projects from scratch, debugging systems, and experimenting with new technologies.</b></li>
-</ul>
-
-<br><br>
-
-<h3 align="left">Connect with me:</h3>
-
-<p align="left">
-
-<a href="https://dev.to/supremeakashdeveloper" target="_blank">
-<img src="https://skillicons.dev/icons?i=devto" height="40" />
-</a>
-
-<a href="https://twitter.com/lakhwanakash" target="_blank">
-<img src="https://skillicons.dev/icons?i=twitter" height="40" />
-</a>
-
-<a href="https://linkedin.com/in/akash-lakhwan-5a729a250" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" height="40" />
-</a>
-
-<a href="https://instagram.com/ak.ashhhhhhhhh" target="_blank">
-<img src="https://skillicons.dev/icons?i=instagram" height="40" />
-</a>
-
-<a href="https://www.geeksforgeeks.org/user/akashlakhcv00/" target="_blank">
-<img src="https://img.icons8.com/color/48/GeeksforGeeks.png" height="40" />
-</a>
-
+<p align="center">
+<a href="https://akash-portfolio-ashy.vercel.app"><img src="assets/hero.svg" width="100%" alt="Akash Lakhwan, full-stack developer in Mohali, India. He looks out over crimson hills with his name standing in the sky behind him." /></a>
 </p>
 
-<br><br>
-
-<h3 align="left">Languages and Tools:</h3>
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=cpp,cs,java,js,ts,react,nodejs,express,mongodb,mysql,postgres,firebase,tailwind,html,css,git,github,postman,tensorflow,azure,gcp" />
-
+<p align="center">
+<a href="https://akash-portfolio-ashy.vercel.app"><img src="assets/link-portfolio.svg" height="40" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/akash-lakhwan-5a729a250/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="mailto:akashlakhwan2329@gmail.com"><img src="assets/link-email.svg" height="40" alt="Email" /></a>
+<a href="https://dev.to/supremeakashdeveloper"><img src="assets/link-devto.svg" height="40" alt="dev.to" /></a>
+<a href="https://x.com/LakhwanAkash"><img src="assets/link-x.svg" height="40" alt="X" /></a>
 </p>
 
-<br><br>
+<img src="assets/sky.svg" width="100%" alt="Akash means sky. I build software for a shopkeeper with milk about to expire, a student choosing a stream, and someone booking a room for a birthday." />
 
-<h3 align="left">Support:</h3>
-
-<p align="left">
-<a href="https://www.buymeacoffee.com/badalakki1t">
-<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
-height="50"
-alt="Buy Me A Coffee" />
-</a>
+<p align="center">
+<a href="https://annam-phi.vercel.app"><img src="assets/annam.svg" width="49%" alt="Annam: food waste forecasting and rescue. Opens the live site." /></a>
+<a href="https://yourspace-sand.vercel.app"><img src="assets/yourspace.svg" width="49%" alt="YourSpace: booking for a private screening room. Opens the live site." /></a>
+<a href="https://impact-lens-ai.vercel.app"><img src="assets/impactlens.svg" width="49%" alt="ImpactLens AI: news, explained for your situation. Opens the live site." /></a>
+<a href="https://path-piolettt.vercel.app"><img src="assets/pathpilot.svg" width="49%" alt="Path Pilot: career guidance for Indian students. Opens the live site." /></a>
 </p>
+
+<p align="center">
+Read the code: <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Annam">Annam</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Yourspace">YourSpace</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/impact-lens-ai">ImpactLens AI</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/PathPilot">Path Pilot</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/BiasBuster">BiasBuster</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Black-Falcon">Black Falcon</a>
+</p>
+
+<img src="assets/stack.svg" width="100%" alt="Tools I use: React, TypeScript, Node.js, Python, FastAPI, PostgreSQL, Tailwind CSS, Astro, Gemini API, MongoDB, Express, Vertex AI, C#, ASP.NET Core, Playwright, Docker and Supabase." />
+
+<img src="assets/year.svg" width="100%" alt="My last year of GitHub contributions drawn as a mountain ridge." />
+
+**Now building** Examora: your future, mapped out one exam at a time.
+
+**Won** first place in AI for Robotics at Hack Summit 2025, leading team Black Falcon.
+
+**Wrote** a paper on AI-based sentiment analysis, accepted at the International Conference on Sustainable Computing 2025 (Springer).
+
+**Certified** Oracle Cloud Infrastructure Generative AI Professional, 2025.
+
+<sub>I also solve problems in C++ and Java on <a href="https://www.geeksforgeeks.org/user/akashlakhcv00/">GeeksforGeeks</a>. If my work helped you, you can <a href="https://www.buymeacoffee.com/badalakki1t">buy me a coffee</a>.</sub>
