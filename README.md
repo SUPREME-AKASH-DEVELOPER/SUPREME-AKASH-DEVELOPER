@@ -22,6 +22,19 @@
 Read the code: <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Annam">Annam</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Yourspace">YourSpace</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/impact-lens-ai">ImpactLens AI</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/PathPilot">Path Pilot</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/BiasBuster">BiasBuster</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Black-Falcon">Black Falcon</a>
 </p>
 
+<p align="center">
+<a href="https://tender-lens-ai.vercel.app"><img src="assets/print-tenderlens.webp" width="32%" alt="TenderLens: checks a bid against the tender, clause by clause. Opens the live site." /></a>
+<a href="https://equipview-hub.vercel.app"><img src="assets/print-equipview.webp" width="32%" alt="EquipView: turns a spreadsheet of machines into a drawing. Opens the live site." /></a>
+<a href="https://assessment-submission-incubyte-3myl.vercel.app"><img src="assets/print-mithai.webp" width="32%" alt="Mithai Dabba: fill a box of sweets, piece by piece. Opens the live site." /></a>
+<a href="https://supreme-akash-developer.github.io/Moodify---AI-Powered-Mood-Based-Playlist-Generator/"><img src="assets/print-moodify.webp" width="32%" alt="Moodify: a mixtape for how you feel. Opens the live site." /></a>
+<a href="https://supreme-akash-developer.github.io/CSS-Snowflake-Animation/"><img src="assets/print-snowflake.webp" width="32%" alt="Paper snowflake: fold it, snip it, unfold it. Opens the live site." /></a>
+<a href="https://supreme-akash-developer.github.io/Valentines-Day-Surprise/"><img src="assets/print-valentine.webp" width="32%" alt="Paper heart: a Valentine that opens like a locket. Opens the live site." /></a>
+</p>
+
+<p align="center">
+And these: <a href="https://github.com/SUPREME-AKASH-DEVELOPER/tender-lens-ai">TenderLens</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/equipview-hub">EquipView</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Assessment-Submission--Incubyte">Mithai Dabba</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Moodify---AI-Powered-Mood-Based-Playlist-Generator">Moodify</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/CSS-Snowflake-Animation">Paper snowflake</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Valentines-Day-Surprise">Paper heart</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/Harvesting-the-Future-AI-Solutions-for-Smallholder-Farmers">Harvesting AI</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/NEWS-WEATHER-WEB">News &amp; Weather</a>, <a href="https://github.com/SUPREME-AKASH-DEVELOPER/coolie-booking">Coolie Booking</a>
+</p>
+
 <img src="assets/stack.svg" width="100%" alt="Tools I use, on a fold-out strip. Interface: React, TypeScript, Tailwind CSS, Astro. Server: Node.js, Express, FastAPI, ASP.NET Core. Data: PostgreSQL, MongoDB, Supabase, BigQuery. AI: Gemini API, Vertex AI, scikit-learn, vision models. Delivery: Docker, Playwright, Vercel, Google Cloud." />
 
 **Now building** Examora: your future, mapped out one exam at a time.
