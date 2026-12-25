@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://akash-portfolio-ashy.vercel.app"><img src="assets/hero.svg" width="100%" alt="Akash Lakhwan, full-stack developer in Mohali, India. The name Akash is cut out of black paper, with a purple and pink night sky moving behind the letters." /></a>
+<a href="https://akash-portfolio-ashy.vercel.app"><img src="assets/hero.svg" width="100%" alt="Akash Lakhwan, Head of Operations at Ethixweb and full-stack developer. The name Akash is cut out of black paper, with a purple and pink night sky moving behind the letters." /></a>
 </p>
 
 <p align="center">
@@ -36,6 +36,8 @@ And these: <a href="https://github.com/SUPREME-AKASH-DEVELOPER/tender-lens-ai">T
 </p>
 
 <img src="assets/stack.svg" width="100%" alt="Tools I use, on a fold-out strip. Interface: React, TypeScript, Tailwind CSS, Astro. Server: Node.js, Express, FastAPI, ASP.NET Core. Data: PostgreSQL, MongoDB, Supabase, BigQuery. AI: Gemini API, Vertex AI, scikit-learn, vision models. Delivery: Docker, Playwright, Vercel, Google Cloud." />
+
+**Now leading** operations at <a href="https://www.ethixweb.com">Ethixweb</a>, where we build websites and AI systems for businesses in the US.
 
 **Now building** Examora: your future, mapped out one exam at a time.
 
